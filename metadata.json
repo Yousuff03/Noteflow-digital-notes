@@ -1,0 +1,6 @@
+{
+  "name": "Folio — Digital Notes",
+  "description": "A clean, responsive digital notes workspace with rich text editing, categories, tags, search, dark mode, and local persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

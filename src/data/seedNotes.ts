@@ -1,0 +1,88 @@
+import type { Note } from '../types/note';
+
+export const SEED_NOTES: Note[] = [
+  {
+    id: 'seed-note-1',
+    title: 'Q4 Product Launch Checklist',
+    description: 'Key deliverables, QA sign-offs, and launch day timeline for version 2.4.',
+    content:
+      '<h2>Pre-Release Milestones</h2><p>Confirm all accessibility checks, dark mode surface contrast, and documentation updates before freezing the release branch.</p><div class="checklist-item" data-checked="true"><input type="checkbox" checked /><span class="checklist-text">Complete responsive layout review on mobile and tablet</span></div><div class="checklist-item" data-checked="true"><input type="checkbox" checked /><span class="checklist-text">Verify offline localStorage persistence across browser reloads</span></div><div class="checklist-item" data-checked="false"><input type="checkbox" /><span class="checklist-text">Publish changelog and notify beta testers</span></div><p>Reference spec: <a href="https://web.dev/learn/design" target="_blank" rel="noopener noreferrer">Responsive Design Guidelines</a></p>',
+    category: 'Projects',
+    tags: ['launch', 'milestone', 'v2.4'],
+    pinned: true,
+    archived: false,
+    trashed: false,
+    createdAt: '2026-12-01T09:30:00.000Z',
+    updatedAt: '2026-12-07T08:40:00.000Z',
+  },
+  {
+    id: 'seed-note-2',
+    title: 'Weekly Team Sync — Engineering',
+    description: 'Agenda items, sprint velocity recap, and cross-functional blockers.',
+    content:
+      '<h2>Key Discussion Points</h2><ul><li><strong>Search Indexing:</strong> Client-side instant filtering now handles full-text queries in under 5ms.</li><li><strong>Editor Ergonomics:</strong> Refined toolbar keyboard accessibility and link validation.</li><li><strong>Next Sprint Focus:</strong> Performance profiling and onboarding polish.</li></ul><h2>Follow-ups</h2><ol><li>Share design tokens summary with frontend engineers.</li><li>Schedule usability walkthrough for Wednesday afternoon.</li></ol>',
+    category: 'Work',
+    tags: ['meeting', 'engineering', 'sprint'],
+    pinned: true,
+    archived: false,
+    trashed: false,
+    createdAt: '2026-12-03T15:15:00.000Z',
+    updatedAt: '2026-12-06T16:15:00.000Z',
+  },
+  {
+    id: 'seed-note-3',
+    title: 'Cognitive Load & Interface Typography',
+    description: 'Reading notes on typographic hierarchy, line measure, and scannability.',
+    content:
+      '<p>Good productivity tools disappear behind the work. Three principles stand out from this week&apos;s reading:</p><ul><li>Keep body prose measure between <strong>60 and 75 characters</strong> for sustained reading comfort.</li><li>Use <em>tabular numerals</em> for timestamps, counters, and metric strips so numbers align cleanly.</li><li>Separate metadata with subtle typographic dividers rather than noisy boxed badges.</li></ul>',
+    category: 'Education',
+    tags: ['typography', 'ux', 'reading'],
+    pinned: false,
+    archived: false,
+    trashed: false,
+    createdAt: '2026-11-28T19:00:00.000Z',
+    updatedAt: '2026-12-05T20:20:00.000Z',
+  },
+  {
+    id: 'seed-note-4',
+    title: 'Winter Reading & Film List',
+    description: 'Books, essays, and documentaries recommended by friends.',
+    content:
+      '<h2>Books to Pick Up</h2><div class="checklist-item" data-checked="true"><input type="checkbox" checked /><span class="checklist-text">The Elements of Typographic Style — Robert Bringhurst</span></div><div class="checklist-item" data-checked="false"><input type="checkbox" /><span class="checklist-text">A Pattern Language — Christopher Alexander</span></div><div class="checklist-item" data-checked="false"><input type="checkbox" /><span class="checklist-text">Working in Public — Nadia Eghbal</span></div><p>Check the neighborhood bookshop this Saturday morning.</p>',
+    category: 'Personal',
+    tags: ['books', 'weekend'],
+    pinned: false,
+    archived: false,
+    trashed: false,
+    createdAt: '2026-11-24T11:00:00.000Z',
+    updatedAt: '2026-12-04T16:45:00.000Z',
+  },
+  {
+    id: 'seed-note-5',
+    title: 'Lightweight Knowledge Graph Concept',
+    description: 'Exploration for bi-directional note linking and quick keyboard capture.',
+    content:
+      '<p>Idea for a future iteration: allow typing <u>double brackets</u> to link related notes together without leaving the keyboard.</p><ul><li>Fast command palette for jumping between notes.</li><li>Backlink counter shown quietly at the bottom of each note.</li><li>Export any collection to clean plain text or printable PDF.</li></ul>',
+    category: 'Ideas',
+    tags: ['concept', 'workflow', 'shortcuts'],
+    pinned: false,
+    archived: false,
+    trashed: false,
+    createdAt: '2026-11-20T13:20:00.000Z',
+    updatedAt: '2026-11-29T10:05:00.000Z',
+  },
+  {
+    id: 'seed-note-6',
+    title: 'Home Studio Ergonomics Setup',
+    description: 'Archived reference measurements for desk height and monitor distance.',
+    content:
+      '<p>Monitor top bezel aligned at eye level, roughly <strong>60cm</strong> viewing distance. Warm 3000K task lamp positioned to the left to prevent screen glare.</p>',
+    category: 'Other',
+    tags: ['workspace', 'reference'],
+    pinned: false,
+    archived: true,
+    trashed: false,
+    createdAt: '2026-10-08T10:00:00.000Z',
+    updatedAt: '2026-10-12T14:30:00.000Z',
+  },
+];

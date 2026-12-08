@@ -1,0 +1,182 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", system-ui, sans-serif;
+    --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", system-ui, sans-serif;
+    --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+
+  html {
+    color-scheme: light;
+  }
+
+  html,
+  body {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    color: #1D1D1F;
+    background-color: #FFFFFF;
+  }
+
+  html.dark,
+  html.dark body {
+    color-scheme: dark;
+    color: #F5F5F7;
+    background-color: #1C1C1E;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-tabular {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Native Apple Notes writing surface typography */
+.note-editor-content {
+  outline: none;
+  line-height: 1.68;
+  font-size: 0.96875rem;
+  color: inherit;
+}
+
+.note-editor-content:empty::before {
+  content: attr(data-placeholder);
+  color: #86868B;
+  pointer-events: none;
+}
+
+.dark .note-editor-content:empty::before {
+  color: #98989D;
+}
+
+.note-editor-content h1 {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-top: 1.35rem;
+  margin-bottom: 0.5rem;
+  letter-spacing: -0.02em;
+}
+
+.note-editor-content h1:first-child,
+.note-editor-content h2:first-child,
+.note-editor-content h3:first-child {
+  margin-top: 0;
+}
+
+.note-editor-content h2 {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.35;
+  margin-top: 1.15rem;
+  margin-bottom: 0.45rem;
+  letter-spacing: -0.015em;
+}
+
+.note-editor-content h3 {
+  font-family: var(--font-display);
+  font-size: 1.03rem;
+  font-weight: 600;
+  line-height: 1.4;
+  margin-top: 0.95rem;
+  margin-bottom: 0.35rem;
+}
+
+.note-editor-content p {
+  margin-bottom: 0.7rem;
+}
+
+.note-editor-content ul {
+  list-style-type: disc;
+  padding-left: 1.45rem;
+  margin-top: 0.3rem;
+  margin-bottom: 0.75rem;
+}
+
+.note-editor-content ol {
+  list-style-type: decimal;
+  padding-left: 1.45rem;
+  margin-top: 0.3rem;
+  margin-bottom: 0.75rem;
+}
+
+.note-editor-content li {
+  margin-bottom: 0.3rem;
+}
+
+.note-editor-content a {
+  color: #B48312;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.dark .note-editor-content a {
+  color: #E9B949;
+}
+
+.note-editor-content hr {
+  border: none;
+  border-top: 1px solid #E5E5EA;
+  margin: 1.25rem 0;
+}
+
+.dark .note-editor-content hr {
+  border-top-color: #3A3A3C;
+}
+
+.note-editor-content .checklist-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.625rem;
+  margin: 0.375rem 0;
+}
+
+.note-editor-content .checklist-item input[type="checkbox"] {
+  margin-top: 0.3rem;
+  width: 1rem;
+  height: 1rem;
+  border-radius: 0.25rem;
+  accent-color: #E9B949;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.note-editor-content .checklist-item[data-checked="true"] .checklist-text {
+  text-decoration: line-through;
+  opacity: 0.55;
+}
+
+/* Native macOS subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(134, 134, 139, 0.28);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(134, 134, 139, 0.48);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
